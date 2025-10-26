@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Légendes du Quartier – Site officiel</title>
+  <meta name="description" content="Une légende par jour… et le quartier se souvient. Histoires, photos, et actualités depuis la page Facebook Légendes du Quartier." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --bg: #0b0b0c; --ink: #eae7e1; --accent: #d4af37; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--ink); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    .heading { font-family: "Playfair Display", Georgia, serif; }
+    .card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); }
+    .glass { backdrop-filter: blur(6px); background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1px solid rgba(255,255,255,0.08); }
+  </style>
+  <!-- Facebook SDK -->
+  <div id="fb-root"></div>
+  <script async defer crossorigin="anonymous" src="https://connect.facebook.net/fr_FR/sdk.js#xfbml=1&version=v20.0" nonce="ldq"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-black/60 glass">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-[var(--accent)]"><path d="M12 2l2.39 4.84 5.34.78-3.86 3.76.91 5.32L12 14.77 6.22 16.7l.91-5.32L3.27 7.62l5.34-.78L12 2z" stroke="currentColor" stroke-width="1.2"/></svg>
+        <span class="heading text-xl">Légendes du Quartier</span>
+      </a>
+      <nav class="hidden sm:flex gap-6 text-sm">
+        <a href="#facebook" class="hover:text-[var(--accent)]">Facebook</a>
+        <a href="#legendes" class="hover:text-[var(--accent)]">Dernières légendes</a>
+        <a href="#abonnement" class="hover:text-[var(--accent)]">Abonnement</a>
+        <a href="#contact" class="hover:text-[var(--accent)]">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 py-20 md:py-28">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="heading text-4xl md:text-5xl leading-tight mb-4">Une légende par jour…<br><span class="text-[var(--accent)]">et le quartier se souvient.</span></h1>
+          <p class="text-white/80 text-lg mb-6">Histoires, photos anciennes, et mystères du quartier Saint‑Sacrement. Retrouvez ici un aperçu du projet et le fil en direct depuis Facebook.</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#facebook" class="px-5 py-3 rounded-xl bg-[var(--accent)] text-black font-medium">Voir le fil Facebook</a>
+            <a href="#abonnement" class="px-5 py-3 rounded-xl border border-white/20">S’abonner aux nouvelles</a>
+          </div>
+        </div>
+        <div class="card rounded-2xl p-5">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-black/40 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-20 h-20 text-white/30"><path fill="currentColor" d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2m1 15l-5-5l1.41-1.41L13 13.17l4.59-4.58L19 10Z"/></svg>
+          </div>
+          <p class="text-sm text-white/60 mt-3">Astuce : ajoutez une image d’en‑tête (photo d’archives, église du Très‑Saint‑Sacrement, etc.). Renommez ce fichier <code>index.html</code> et publiez‑le (voir instructions plus bas).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facebook Section -->
+  <section id="facebook" class="border-t border-white/10 py-14">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="heading text-3xl mb-6">Fil Facebook en direct</h2>
+      <div class="grid lg:grid-cols-2 gap-8">
+        <div class="card rounded-2xl p-5">
+          <div class="fb-page" data-href="https://www.facebook.com/legendesduquartier" data-tabs="timeline" data-width="500" data-height="680" data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+            <blockquote cite="https://www.facebook.com/legendesduquartier" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/legendesduquartier">Légendes du Quartier</a></blockquote>
+          </div>
+        </div>
+        <div class="card rounded-2xl p-5">
+          <h3 class="heading text-2xl mb-3">À propos</h3>
+          <p class="text-white/80">Projet communautaire de mémoire vivante du quartier Saint‑Sacrement : légendes urbaines, petites histoires vraies, et patrimoine raconté au quotidien.</p>
+          <ul class="mt-5 space-y-2 text-white/80">
+            <li>• Nouveau texte presque chaque jour</li>
+            <li>• Photos et cartes anciennes</li>
+            <li>• Appels à témoignages</li>
+          </ul>
+          <a target="_blank" rel="noopener" href="https://www.facebook.com/legendesduquartier" class="inline-flex items-center gap-2 mt-6 px-4 py-2 rounded-lg border border-white/20">Ouvrir la page Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dernières légendes (manuelles) -->
+  <section id="legendes" class="border-t border-white/10 py-14">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="heading text-3xl mb-8">Dernières légendes (sélection)</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Carte exemple 1 -->
+        <article class="card rounded-2xl p-5">
+          <h3 class="heading text-xl">La légende de la côte Holland</h3>
+          <p class="text-white/70 mt-2 text-sm">Un brouillard remonte chaque soir, porteur de pas oubliés…</p>
+          <a href="#facebook" class="mt-4 inline-flex text-sm hover:text-[var(--accent)]">Lire sur Facebook →</a>
+        </article>
+        <!-- Carte exemple 2 -->
+        <article class="card rounded-2xl p-5">
+          <h3 class="heading text-xl">Les lampadaires d’Ernest‑Gagnon</h3>
+          <p class="text-white/70 mt-2 text-sm">Quand la lumière vacille, les anciens chuchotent encore.</p>
+          <a href="#facebook" class="mt-4 inline-flex text-sm hover:text-[var(--accent)]">Lire sur Facebook →</a>
+        </article>
+        <!-- Carte exemple 3 -->
+        <article class="card rounded-2xl p-5">
+          <h3 class="heading text-xl">L’arbre en feu du Parc Bellevue</h3>
+          <p class="text-white/70 mt-2 text-sm">Un tronc noirci, des feuilles qui crépitent sans brûler…</p>
+          <a href="#facebook" class="mt-4 inline-flex text-sm hover:text-[var(--accent)]">Lire sur Facebook →</a>
+        </article>
+      </div>
+      <p class="text-white/50 text-sm mt-5">Astuce : dupliquez ces cartes et mettez vos liens ou ancres vers vos publications Facebook.</p>
+    </div>
+  </section>
+
+  <!-- Abonnement -->
+  <section id="abonnement" class="border-t border-white/10 py-14">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="heading text-3xl mb-3">Recevoir les nouvelles</h2>
+      <p class="text-white/70 mb-6">Ajoutez ici un lien d’inscription (Mailchimp, Buttondown, Substack) ou un formulaire Google Forms.</p>
+      <a href="#" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-[var(--accent)] text-black font-medium">Je m’inscris</a>
+      <p class="text-white/50 text-xs mt-3">Remplacez le lien ci‑dessus par votre véritable URL d’abonnement.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="border-t border-white/10 py-14">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="heading text-3xl mb-4">Contact</h2>
+      <div class="card rounded-2xl p-6">
+        <p>Écrivez‑nous : <a href="mailto:contact@legendesduquartier.ca" class="underline hover:text-[var(--accent)]">contact@legendesduquartier.ca</a></p>
+        <p class="text-white/60 text-sm mt-2">Vous n’avez pas de domaine ? Laissez l’e‑mail et utilisez l’hébergement gratuit ci‑dessous.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-10 text-center text-white/50 text-sm">
+    <p>© <span id="year"></span> Légendes du Quartier · Fait avec ❤️ au quartier Saint‑Sacrement</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
